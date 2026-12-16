@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "承诺落实清单",
+    "slug": "promise-tracker",
+    "scheme": "promisetracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#171717",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#171717"
+      },
+      "package": "com.anonymous.promisetracker"
+    }
+  }
+}
